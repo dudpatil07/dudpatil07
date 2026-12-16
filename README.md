@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=header&text=dudpatil07&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=CP%20%7C%20DSA%20%7C%20Maths%20%7C%20C%2B%2B%20Low%20Level&descAlignY=60&descFontSize=17)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=header&text=SHUBHAM&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=CP%20%7C%20DSA%20%7C%20Maths%20%7C%20C%2B%2B%20Low%20Level&descAlignY=60&descFontSize=17)
 
-### Hey, I am dudpatil07
+### Hey, I am Shubham patil 
 
 **Competitive programmer at heart. Low-level C++ enthusiast. Qt/QML builder.**
 
