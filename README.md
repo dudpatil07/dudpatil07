@@ -105,8 +105,6 @@ HTML, CSS, and JavaScript.
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dudpatil07&layout=compact&theme=radical&hide_border=true)
 ![GitHub streak](https://streak-stats.demolab.com/?user=dudpatil07&theme=radical&hide_border=true)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dudpatil07&theme=react-dark&hide_border=true)
-
 </div>
 
 ## 🎯 Currently
