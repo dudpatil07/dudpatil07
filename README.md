@@ -40,6 +40,7 @@ keyboard for touch laptops.
 | TypeScript and React | DepositDesk (SIH prototype web app), modern frontend builds |
 | JavaScript, HTML, CSS | AnimeVerse anime recommender web app |
 | QML and C++ with Qt 6 | FloatKeys floating keyboard, KdeHello Kirigami starter, KDE contribution prep |
+| C + libfprint | FprintMacroPad direct daemon — fingerprint templates → `/dev/uinput` injection |
 
 ## 🛠️ Tools and frameworks
 
@@ -95,6 +96,27 @@ HTML, CSS, and JavaScript.
 
 </td>
 </tr>
+<tr>
+<td colspan="2">
+
+### 👆 [FprintMacroPad — Multi-Finger Macro Pad](https://github.com/dudpatil07/pupp3t-master)
+
+<img align="right" width="170" src="assets/fingerprint-patterns.jpg" alt="Fingerprint patterns">
+
+Turns a laptop fingerprint sensor into a secret macro pad: **each of your
+five fingers triggers its own, fully customizable action** — open apps,
+key chords, typed text, clicks, or any shell script (GUI-lit Test/Save per
+finger, or edit `mappings.json`). Defaults on my machine: index → VS Code,
+middle → Firefox, ring → terminal, thumb → Dolphin, little → close
+everything.
+
+Built on real hardware: Synaptics FS7604 (Prometheus, `06cb:00f0`,
+press-type, 9 enroll stages) via fprintd D-Bus and direct libfprint →
+`/dev/uinput`, with ydotool injection on Wayland and a Windows WBF port.
+Qt 6 · QML · Kirigami · C++ · C.
+
+</td>
+</tr>
 </table>
 
 ## 📈 GitHub dashboard
@@ -112,6 +134,7 @@ HTML, CSS, and JavaScript.
 - Preparing for **Season of KDE 2027** (FasterApp idea: using SIMD with the Highway library to speed up KDE apps)
 - Grinding DSA and CP, and going deeper into low-level C++ and performance optimization
 - Building FloatKeys and learning Qt/QML/Kirigami by shipping real projects
+- Shipping low-level hardware projects — FprintMacroPad maps each fingerprint to a customizable macro (libfprint, fprintd, uinput)
 
 ---
 
